@@ -64,5 +64,126 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-MINDBRIDGE AI is a company surfaced via the API Evangelist harvest backlog (source: secondary-market) and added to the network as a stub for full-pipeline profiling.
-- https://www.nasdaqprivatemarket.com/
+MindBridge AI provides an autonomous financial oversight platform that leverages artificial intelligence to detect anomalies, assess risk, and enhance audit processes across enterprises. The solution integrates with ERP, data warehouses, and accounting systems, offering real‑time insights for financial close, spend integrity, and augmented assurance. It serves sectors such as enterprise, advisory, audit, oil & gas, manufacturing, retail, and the public sector, helping organizations improve accuracy, reduce fraud, and streamline compliance.
+
+**Areas:** Company · AI · Finance · Auditing · Automation
+
+## MINDBRIDGE AI on APIs.io
+
+Everything profiled for MINDBRIDGE AI is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/mindbridge-ai/](https://apis.io/providers/mindbridge-ai/)** — or go straight to one of the APIs or properties below.
+
+### APIs (2)
+
+- [MindBridge API](https://apis.io/apis/mindbridge-ai/mindbridge-api/) — REST API for MindBridge AI platform
+- [MindBridge API API](https://apis.io/apis/mindbridge-ai/mindbridge-api-api/) — The MindBridge API is an HTTP REST API that provides access to MindBridge entities and processes. Request and response bodies are
+
+### Published properties
+
+Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
+
+#### AsyncAPI (1)
+
+Event-driven and webhook contracts.
+
+- [Mindbridge Ai Webhooks](https://apis.io/asyncapis/mindbridge-ai/mindbridge-ai-webhooks/)
+
+#### JSON Schema (6)
+
+The data models the API reads and writes.
+
+- [Analysis Source](https://apis.io/schemas/mindbridge-ai/mindbridge-ai-api-analysis-source-create/)
+- [Analysis Source](https://apis.io/schemas/mindbridge-ai/mindbridge-ai-api-analysis-source-read/)
+- [API Token](https://apis.io/schemas/mindbridge-ai/mindbridge-ai-api-api-token-read/)
+- [Library](https://apis.io/schemas/mindbridge-ai/mindbridge-ai-api-library-read/)
+- [Task](https://apis.io/schemas/mindbridge-ai/mindbridge-ai-api-task-read/)
+- [API token creation response](https://apis.io/schemas/mindbridge-ai/mindbridge-ai-create-api-token-response-read/)
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Mindbridge Ai Context](https://apis.io/jsonld/mindbridge-ai/mindbridge-ai-context/)
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [MINDBRIDGE AI API Rules](https://apis.io/rules/mindbridge-ai/mindbridge-ai-rules/)
+
+#### Security (1)
+
+Authentication, trust centre, and vulnerability disclosure.
+
+- [MINDBRIDGE AI Domain Security](https://apis.io/security/mindbridge-ai/mindbridge-ai-domain-security/)
+
+## Where to find this API
+
+Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
+
+- [Website](https://www.mindbridge.ai/)
+- [Documentation](https://dev.mindbridge.ai/)
+- [Getting started](https://developer.mindbridge.ai/api-explorer/quick-start)
+- [API reference](https://developer.mindbridge.ai/llms.txt)
+- [Support](https://support.mindbridge.ai/hc/en-us)
+- [Changelog](https://developer.mindbridge.ai/release-notes/versioned-notes)
+- [Blog](https://www.mindbridge.ai/blog/)
+- [Security](https://www.mindbridge.ai/support/security/)
+- [Terms of service](https://www.mindbridge.ai/terms-of-service/)
+- [Privacy policy](https://www.mindbridge.ai/privacy-policy/)
+- [Status](https://status.mindbridge.ai/)
+
+## API Evangelist rating
+
+**Kin Score 55.1** — strong · rubric 0.27.0 · scored 2026-12-16
+
+| Facet | Score |
+|---|---|
+| Discoverability | 58.9 |
+| Contract quality | 64.9 |
+| Contract governance | 79.1 |
+| Operational transparency | 50.0 |
+| Developer ergonomics | 45.2 |
+| Access clarity | 34.2 |
+
+**Agent readiness 35.8** — agent-ready
+
+| Agent-readiness dimension | Result |
+|---|---|
+| Spec Presence | yes |
+| Agentic Access | — |
+| Reversibility Documented | — |
+| MCP Server | documented (partial credit) |
+| Auth Clarity | served (partial credit) |
+| Idempotency | — |
+| Error Semantics | derived (partial credit) |
+| OpenAPI Examples | — |
+| Rate Limit Signal | — |
+| Event Surface Described | unknown |
+| Agent Skills | — |
+| Well Known Catalog | yes |
+| Consent Identity | — |
+| Agent Card | conformant |
+| Dry Run Mode | — |
+| Delegated Identity | — |
+| Protected Resource Metadata | — |
+| Dynamic Client Registration | — |
+| Agentic Commerce | — |
+| Pagination Ratio | na |
+| Operation Distinctiveness | na |
+| MCP Tool Quality | na |
+
+**Regulatory alignment 22.7** — Horizontal (data, software, accessibility, platform)
+
+The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/mindbridge-ai/](https://apis.io/providers/mindbridge-ai/).
+
+## How this profile is made
+
+API Evangelist profiles a company's public API surface the way a developer would find it: the website, developer portal and documentation, the specifications it publishes, its public repositories, and its pricing, status and changelog pages. From that it derives the properties above — contracts split per API, workflows, schemas, collections, governance rules, plans and rate limits — and scores them against the published [Kin Score rubric](https://github.com/api-evangelist/kin-score).
+
+The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for MINDBRIDGE AI: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
+
+## Open an issue
+
+- **Something about this listing** — a wrong description, a missing API, a stale artifact or a question about the rating: [open an issue on this repository](https://github.com/api-evangelist/mindbridge-ai/issues/new).
+- **A new API, or one that is not in the catalog yet** — [submit it on APIs.io](https://apis.io/add/).
+- **Anything else** — [the APIs.io inbox](https://github.com/api-search/inbox/issues/new) or [info@apievangelist.com](mailto:info@apievangelist.com).
